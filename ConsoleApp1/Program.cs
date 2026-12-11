@@ -40,5 +40,6 @@ class Program
         cars.Where(c => c.IsOld()).ToList().ForEach(c => c.DisplayInfo());
 
         Console.WriteLine($"\nСреден пробег: {cars.Average(c => c.Mileage):F2} км");
+        Console.WriteLine(":)))))))))))))))))))");
     }
 }
